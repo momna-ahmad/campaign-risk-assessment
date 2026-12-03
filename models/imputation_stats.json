@@ -1,0 +1,32 @@
+{
+  "train_numerical_medians": {
+    "duration": 30.0,
+    "goal_converted": 4000.0,
+    "problem_statement": 6.0,
+    "proof_of_capability": 5.443001222493888,
+    "idea_clarity": 8.0,
+    "differentiation": 6.003896997019943,
+    "gtm_strategy": 5.17932457212714,
+    "business_model": 5.121121809567477,
+    "vagueness": 3.698731662591687,
+    "credibility": 7.0
+  },
+  "known_ctg_values": [
+    "Art",
+    "Comics",
+    "Crafts",
+    "Dance",
+    "Design",
+    "Fashion",
+    "Film & Video",
+    "Food",
+    "Games",
+    "Journalism",
+    "Music",
+    "Photography",
+    "Publishing",
+    "Technology",
+    "Theater",
+    "Unknown"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "input": {
+    "ctg": "Food",
+    "duration": 30.0,
+    "goal_converted": 60000.0,
+    "problem_statement": 6.0,
+    "proof_of_capability": 2.0,
+    "idea_clarity": 8.0,
+    "differentiation": 4.0,
+    "gtm_strategy": 3.0,
+    "business_model": 5.0,
+    "vagueness": 4.0,
+    "credibility": 6.0
+  },
+  "expected_success_probability": 0.062596,
+  "expected_risk_score": 9.37
+}

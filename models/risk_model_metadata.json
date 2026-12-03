@@ -1,0 +1,57 @@
+{
+  "model_file": "random_forest_risk_model.pkl",
+  "target_column": "state",
+  "label_mapping": {
+    "Failed": 0,
+    "Successful": 1
+  },
+  "positive_class": 1,
+  "categorical_features": [
+    "ctg"
+  ],
+  "numerical_features": [
+    "duration",
+    "goal_converted",
+    "problem_statement",
+    "proof_of_capability",
+    "idea_clarity",
+    "differentiation",
+    "gtm_strategy",
+    "business_model",
+    "vagueness",
+    "credibility"
+  ],
+  "all_input_features": [
+    "ctg",
+    "duration",
+    "goal_converted",
+    "problem_statement",
+    "proof_of_capability",
+    "idea_clarity",
+    "differentiation",
+    "gtm_strategy",
+    "business_model",
+    "vagueness",
+    "credibility"
+  ],
+  "risk_score_formula": "(1 - success_probability) * 10",
+  "risk_score_range": [
+    0.0,
+    10.0
+  ],
+  "evaluation_metrics": {
+    "accuracy": 0.7751,
+    "precision_successful": 0.8481,
+    "recall_successful": 0.7913,
+    "f1_successful": 0.8187,
+    "roc_auc": 0.8587,
+    "brier_score": 0.1538
+  },
+  "environment": {
+    "python_version": "3.13.18",
+    "scikit_learn_version": "1.6.1",
+    "pandas_version": "2.2.3",
+    "numpy_version": "2.4.6",
+    "joblib_version": "1.6.0"
+  }
+}
