@@ -1,0 +1,17 @@
+geopandas==1.2.0
+joblib==1.6.0
+numpy==2.4.6
+pandas==2.2.3
+pandas-datareader==0.11.1
+pandas-gbq==0.30.0
+pandas-stubs==2.2.3.250527
+scikit-learn==1.6.1
+sklearn-pandas==2.2.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+python-dotenv>=1.0.1
+joblib>=1.4.2
+supabase>=2.9.0
+google-genai>=0.8.0
+groq>=0.11.0
